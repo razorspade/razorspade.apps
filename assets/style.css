@@ -90,7 +90,6 @@ table{table-layout:fixed}
 .coffee a{border-color:rgba(210,148,79,.5)}.coffee a:hover{border-color:var(--bronze);color:var(--ink)}
 .coffee span{font-size:.85rem}
 
-.hero img.logo{width:auto;height:200px;padding:22px;border-radius:50%;box-shadow:none;
-background:radial-gradient(closest-side,rgba(120,170,255,.42),rgba(79,182,255,.14) 60%,transparent 100%);
-filter:drop-shadow(0 0 1px rgba(220,235,255,.7))}
-@media (max-width:600px){.hero img.logo{height:160px;padding:18px;margin-left:-18px}}
+.hero img.logo{width:auto;height:170px;padding:0;border-radius:0;box-shadow:none;background:none;overflow:visible;
+filter:drop-shadow(0 0 1px rgba(225,238,255,.85)) drop-shadow(0 0 14px rgba(79,182,255,.45)) drop-shadow(0 0 36px rgba(47,107,255,.30))}
+@media (max-width:600px){.hero img.logo{height:130px}}
