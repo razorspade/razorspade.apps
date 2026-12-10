@@ -77,3 +77,8 @@ table{table-layout:fixed}
 }
 .card .cardlink{text-decoration:none;color:var(--ink);display:block}
 .card .btn{margin:14px 0 0}
+
+.coffee{margin:22px 0 14px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.coffee a{display:inline-block;margin:0;padding:9px 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink);font-weight:600;background:rgba(255,255,255,.04)}
+.coffee a:hover{border-color:currentColor;color:var(--ink)}
+.coffee span{font-size:.85rem}
