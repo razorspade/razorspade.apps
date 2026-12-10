@@ -14,3 +14,5 @@ Website for the Android apps **Bad News Weather** and **HourBank** (GitHub Pages
 | Legal notice (Impressum) | `impressum.html` |
 
 Language: picked from the browser, switchable at the top right, or forced with `?lang=de|en|fr`.
+
+Schriften: Fraunces und Figtree, SIL Open Font License 1.1 (assets/fonts/OFL-*.txt), lokal eingebunden, ohne Google-Fonts-Server.
