@@ -64,3 +64,14 @@ html[data-l="de"] .sw [data-set="de"],html[data-l="en"] .sw [data-set="en"],html
 @media (max-width:600px){.hero{flex-direction:column;align-items:flex-start;padding-top:40px}.hero h1{font-size:2.1rem}.shots img{height:400px}}
 .btn.soon{background:transparent;border:1px solid var(--green);color:var(--green);box-shadow:none;cursor:default}
 .tag{font-size:.7rem;font-weight:700;vertical-align:3px;margin-left:6px;padding:2px 8px;border-radius:999px;background:var(--grad);color:#04140b}
+main,.doc{overflow-wrap:break-word;hyphens:auto}
+table{table-layout:fixed}
+@media (max-width:600px){
+  header.top nav{margin-left:0;width:100%;gap:14px}
+  .doc{padding:6px 16px 18px}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
+  table.stack tr:first-child{display:none}
+  table.stack tr{border-bottom:1px solid var(--line);padding:10px 0}
+  table.stack td{border:0;padding:2px 0}
+  table.stack td::before{content:attr(data-k);display:block;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:6px}
+}
