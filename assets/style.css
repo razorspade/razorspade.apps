@@ -75,3 +75,5 @@ table{table-layout:fixed}
   table.stack td{border:0;padding:2px 0}
   table.stack td::before{content:attr(data-k);display:block;font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:6px}
 }
+.card .cardlink{text-decoration:none;color:var(--ink);display:block}
+.card .btn{margin:14px 0 0}
