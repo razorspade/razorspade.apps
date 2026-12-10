@@ -46,3 +46,10 @@ html[data-l="de"] span.l[lang="de"],html[data-l="en"] span.l[lang="en"],html[dat
 .sw button{font:inherit;font-size:.8rem;padding:3px 8px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
 html[data-l="de"] .sw [data-set="de"],html[data-l="en"] .sw [data-set="en"],html[data-l="fr"] .sw [data-set="fr"]{background:var(--ink);color:var(--bg)}
 .doc h1{font-size:1.6rem;margin:18px 0 4px}
+.promise{list-style:none;padding:0;margin:10px 0 24px;display:flex;flex-wrap:wrap;gap:8px}
+.promise li{font-size:.9rem;padding:5px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.promise li::before{content:"✓ ";color:var(--hb);font-weight:700}
+.cta{margin:36px 0 8px;padding:24px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);text-align:center}
+.cta h2{margin:0 0 4px}.cta p{color:var(--muted);margin:0 0 14px}
+.card .more{color:var(--ink);font-weight:600;margin-top:12px}
+.shots{margin-top:8px}
